@@ -1,0 +1,64 @@
+/* Global document styling */
+body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+    line-height: 1.4;
+    color: #111111;
+    background-color: #ffffff;
+    margin: 0;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 24px 40px;
+}
+
+/* Header 1: dark grey with a blue underline */
+h1 {
+    font-size: 20pt;
+    font-weight: bold;
+    color: #404040;
+    border-bottom: 1px solid #4472C4;
+    padding-bottom: 3px;
+    margin: 28px 0 12px;
+}
+
+/* Header 2: Microsoft Word-style navy */
+h2 {
+    font-size: 16pt;
+    font-weight: bold;
+    color: #1F4E79;
+    margin: 18px 0 8px;
+}
+
+p { margin: 0 0 12px; }
+strong, b { font-weight: bold; }
+a { color: #1F4E79; }
+ul, ol { padding-left: 28px; }
+
+/* Responsive pictures and videos */
+img, video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 16px auto;
+}
+figure { margin: 20px 0; }
+figcaption {
+    font-size: 11pt;
+    color: #555555;
+    text-align: center;
+    font-style: italic;
+}
+iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    margin: 16px 0;
+}
+.image-row video {
+    width: 100%;
+    height: auto;
+}

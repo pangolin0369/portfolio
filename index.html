@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Joshua Fox | Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .image-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .image-row figure {
+            flex: 1 1 250px;
+            max-width: 420px;
+            margin: 0;
+            text-align: center;
+        }
+
+        .image-row img {
+            width: 100%;
+            height: auto;
+        }
+
+        .large-image {
+            display: block;
+            width: 100%;
+            max-width: 750px;
+            margin: 20px auto;
+        }
+
+        figcaption {
+            font-size: 11pt;
+            color: #555555;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+<main>
+
+    <h1>Joshua Fox — Engineering Portfolio</h1>
+
+    <h2>Professional Profile</h2>
+
+    <p>
+        I am pursuing a career in robotics, with a particular
+        interest in motion, system dynamics, and control,
+        especially as applied to aerial and legged robotic systems.
+        My ambition is to understand, model, and control
+        physical systems.
+    </p>
+
+    <p>
+        I use my background in mechanical design, electronics,
+        mathematics, and programming to explore these interests
+        through practical engineering, simulation, and experimentation.
+    </p>
+
+    <h1>Drone Piloting</h1>
+
+    <p>
+        A demonstration of my recreational drone piloting
+        in a simulated flight environment.
+    </p>
+
+    <video class="large-image" controls muted preload="metadata">
+        <source src="videos/DroneFlightBestTime6.mp4" type="video/mp4">
+        Your browser does not support video playback.
+    </video>
+
+
+    <!-- ========================================= -->
+    <!-- QUADRUPED ROBOT                           -->
+    <!-- ========================================= -->
+
+    <h1>Quadruped Robot</h1>
+
+    <img class="large-image"
+         src="images/Quad_Full.png"
+         alt="Quadruped robot design">
+
+    <h2>Project Overview</h2>
+
+    <p>
+        The objective of this project is to develop a quadruped
+        robotic platform for exploring locomotion, system dynamics,
+        mathematical modelling, and advanced control methods.
+    </p>
+
+    <p>
+        The project incorporates mechanical design, embedded
+        electronics, mathematical analysis, simulation,
+        and physical experimentation.
+    </p>
+
+
+    <h2>Mechanical Design</h2>
+
+    <p>
+        The mechanical design focuses on the development of
+        a three-degree-of-freedom leg, actuator integration,
+        power transmission, and foot design.
+    </p>
+
+    <div class="image-row">
+
+        <figure>
+            <img src="images/Quad_Leg.png">
+            <figcaption>Leg assembly</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Quad_Leg2.png">
+            <figcaption>Leg assembly — additional view</figcaption>
+        </figure>
+
+    </div>
+
+    <div class="image-row">
+
+        <figure>
+            <img src="images/Quad_Hip.png">
+            <figcaption>Hip assembly</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Quad_Hip2.png">
+            <figcaption>Hip assembly — additional view</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Quad_Foot.png">
+            <figcaption>Foot design</figcaption>
+        </figure>
+
+    </div>
+
+
+    <h2>Actuation and Position Sensing</h2>
+
+    <p>
+        The actuation system incorporates brushless DC motors,
+        mechanical transmission systems, and magnetic encoders
+        for joint position feedback.
+    </p>
+
+    <div class="image-row">
+
+        <figure>
+            <img src="images/Quad_Motor.png">
+            <figcaption>Motor assembly</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Quad_Motor2.png">
+            <figcaption>Motor assembly — additional view</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Quad_Encoder.png">
+            <figcaption>Encoder integration</figcaption>
+        </figure>
+
+    </div>
+
+    <p>
+        Experimental data collected from physical hardware
+        is used to analyze system behaviour and evaluate
+        actuator performance.
+    </p>
+
+    <div class="image-row">
+        <figure>
+            <img src="images/Quad_Graph.png">
+            <figcaption>Experimental system response</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Quad_Graph2.png">
+            <figcaption>Additional experimental data</figcaption>
+        </figure>
+    </div>
+
+
+    <h2>Mathematical Modelling and Kinematics</h2>
+
+    <p>
+        Mathematical models are developed to describe the
+        relationship between joint angles, foot position,
+        joint velocities, and applied forces.
+    </p>
+
+    <p>
+        <strong>Areas of investigation:</strong>
+        Forward and inverse kinematics, Jacobian matrices,
+        workspace analysis, rigid-body dynamics, and
+        task-space control.
+    </p>
+
+    <div class="image-row">
+
+        <figure>
+            <img src="images/Quad_Diagram.png">
+            <figcaption>System diagram</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Quad_Desmos_Leg.png">
+            <figcaption>Mathematical leg representation</figcaption>
+        </figure>
+
+    </div>
+
+    <div class="image-row">
+
+        <figure>
+            <img src="images/Quad_Desmos.png">
+            <figcaption>Mathematical modelling in Desmos</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Quad_Desmos_Ranges.png">
+            <figcaption>Range of motion analysis</figcaption>
+        </figure>
+
+    </div>
+
+
+    <h2>Simulation and Control</h2>
+
+    <p>
+        MuJoCo is used to investigate the kinematic and dynamic
+        behaviour of the robotic system, develop motion trajectories,
+        and evaluate control strategies before implementation
+        on physical hardware.
+    </p>
+
+    <p>
+        <strong>Control methods under investigation:</strong>
+        Joint-space control, task-space control, impedance
+        control, gravity compensation, and feedforward control.
+    </p>
+
+    <div class="image-row">
+        <figure>
+            <video controls muted preload="metadata">
+                <source src="videos/LegModelMove.mp4" type="video/mp4">
+            </video>
+            <figcaption>Leg kinematic modelling</figcaption>
+        </figure>
+
+        <figure>
+            <video controls muted preload="metadata">
+                <source src="videos/LegDrawCircle.mp4" type="video/mp4">
+            </video>
+            <figcaption>Circular trajectory tracking</figcaption>
+        </figure>
+    </div>
+
+    <div class="image-row">
+        <figure>
+            <video controls muted preload="metadata">
+                <source src="videos/LegJumping.mp4" type="video/mp4">
+            </video>
+            <figcaption>Leg jumping experiment</figcaption>
+        </figure>
+
+        <figure>
+            <video controls muted preload="metadata">
+                <source src="videos/DemonicQuad.mp4" type="video/mp4">
+            </video>
+            <figcaption>Quadruped motion experimentation</figcaption>
+        </figure>
+    </div>
+
+
+    <h2>Physical Prototyping</h2>
+
+    <p>
+        Physical prototypes provide a platform for evaluating
+        mechanical performance, actuator behaviour, sensor
+        integration, and control implementation.
+    </p>
+
+    <img class="large-image"
+         src="images/Quad_Leg_Real.png"
+         alt="Physical leg prototype">
+
+
+    <!-- ========================================= -->
+    <!-- BLDC MOTOR DRIVER                         -->
+    <!-- ========================================= -->
+
+    <h1>Brushless DC Motor Driver</h1>
+
+    <h2>Project Overview</h2>
+
+    <p>
+        The objective of this project is to develop a custom
+        three-phase brushless DC motor driver capable of
+        precise current and torque control.
+    </p>
+
+    <p>
+        The project explores power electronics, embedded
+        programming, motor modelling, and feedback control.
+    </p>
+
+
+    <h2>Electrical Design</h2>
+
+    <div class="image-row">
+
+        <figure>
+            <img src="images/MD_Circuit.png">
+            <figcaption>Motor driver circuit design</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/MD_Circuit2.png">
+            <figcaption>Additional motor driver circuitry</figcaption>
+        </figure>
+
+    </div>
+
+
+    <h2>Motor Control</h2>
+
+    <p>
+        <strong>Areas of investigation:</strong>
+    </p>
+
+    <ul>
+        <li>Field-oriented control (FOC)</li>
+        <li>Space vector pulse-width modulation (SVPWM)</li>
+        <li>Clarke and Park transformations</li>
+        <li>Current sensing and signal conditioning</li>
+        <li>Motor parameter identification</li>
+        <li>Current, velocity, and position control</li>
+    </ul>
+
+
+    <!-- ========================================= -->
+    <!-- RC MARIO KART                             -->
+    <!-- ========================================= -->
+
+    <h1>RC Mario Kart</h1>
+
+    <h2>Project Overview</h2>
+
+    <p>
+        This project explores the integration of mechanical
+        design, electronic circuits, and embedded control
+        within a remotely controlled vehicle.
+    </p>
+
+    <div class="image-row">
+
+        <figure>
+            <img src="images/Mario_Kart.png">
+            <figcaption>RC Mario Kart</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Mario_Kart2.png">
+            <figcaption>Additional vehicle view</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Mario_Kart3.png">
+            <figcaption>Vehicle development</figcaption>
+        </figure>
+
+    </div>
+
+
+    <!-- ========================================= -->
+    <!-- ELECTRONICS PROJECTS                      -->
+    <!-- ========================================= -->
+
+    <h1>Electronic Circuit Design</h1>
+
+    <h2>Timing and Signal Processing</h2>
+
+    <p>
+        Circuit design and experimentation involving timing,
+        digital signals, frequency division, and sensor interfacing.
+    </p>
+
+    <div class="image-row">
+
+        <figure>
+            <img src="images/Timer_Circuit.png">
+            <figcaption>Timer circuit</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Encoder.png">
+            <figcaption>Encoder circuitry</figcaption>
+        </figure>
+
+    </div>
+
+    <h2>Divider Circuits</h2>
+
+    <div class="image-row">
+
+        <figure>
+            <img src="images/Dividor_Maybe.png">
+            <figcaption>Divider circuit design</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Dividor2.png">
+            <figcaption>Additional divider circuit</figcaption>
+        </figure>
+
+    </div>
+
+</main>
+</body>
+</html>
